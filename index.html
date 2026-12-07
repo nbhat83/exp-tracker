@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+<title>My Table App</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+<div class="container">
+ 
+<h1>My Records</h1>
+ 
+<div class="form-container">
+
+    <input type="date" id="expenseDate">
+
+    <input type="number" id="amount" placeholder="Amount">
+
+    <select id="category">
+        <option value="">Select Category</option>
+        <option value="Food">Food</option>
+        <option value="Grocery">Grocery</option>
+        <option value="Transport">Transport</option>
+        <option value="Household">Household</option>
+        <option value="Shopping">Shopping</option>
+        <option value="OTT">OTT</option>
+        <option value="MonthlyBills">MonthlyBills</option>
+        
+    </select>
+
+    <select id="subCategory">
+        <option value="">Select Sub Category</option>
+    </select>
+
+    <select id="paymentMode">
+        <option value="">Payment Mode</option>
+        <option value="UPI">UPI</option>
+        <option value="Cash">Cash</option>
+        <option value="Credit Card">Axix Card</option>
+        <option value="Credit Card">ICICI Card</option>
+        <option value="Credit Card">SBI Card</option>
+        <option value="Debit Card">Axis</option>
+        <option value="Debit Card">BOB</option>
+    </select>
+
+    <input type="text" id="notes" placeholder="Notes">
+
+    <button id="addBtn">Save Record</button>
+
+    <button id="exportBtn">Export Excel</button>
+
+    <button id="backupBtn">Backup Data</button>
+
+    <button id="restoreBtn">Restore Data</button>
+
+    <input type="file" id="restoreFile" accept=".json" style="display:none">
+
+    <input type="text" id="searchBox" placeholder="Search records...">
+
+    <select id="categoryFilter"><option value="">All Categories</option></select>
+
+</div>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h3>Total Records</h3>
+        <h2 id="totalRecords">0</h2>
+    </div>
+
+    <div class="card">
+        <h3>Total Amount</h3>
+        <h2 id="totalAmount">0</h2>
+    </div>
+
+    <div class="card">
+        <h3>This Month</h3>
+        <h2 id="monthlyAmount">0</h2>
+    </div>
+
+</div> 
+
+<div class="category-summary">
+
+    <h3>Category Summary</h3>
+
+    <div id="categorySummary"></div>
+
+</div>
+
+<div class="table-container">
+    <table id="recordTable">
+        <thead>
+            <tr>
+                <th onclick="sortTable('expenseDate')">
+                    Date
+                </th>
+
+                <th onclick="sortTable('amount')">
+                    Amount
+                </th>
+
+                <th onclick="sortTable('category')">
+                    Category
+                </th>
+
+                <th onclick="sortTable('subCategory')">
+                    Sub Category
+                </th>
+
+                <th onclick="sortTable('paymentMode')">
+                    Payment Mode
+                </th>
+
+                <th onclick="sortTable('notes')">
+                    Notes
+                </th>
+
+                <th>
+                    Action
+                </th>
+            </tr>
+        </thead>
+    <tbody id="tableBody">
+</div>
+</tbody>
+</table>
+ 
+</div>
+ 
+<script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+
+<script src="js/config.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/export.js"></script>
+<script src="js/backup.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/tables.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/script.js"></script>
+ 
+</body>
+</html>
