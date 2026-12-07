@@ -14,46 +14,102 @@
  
 <div class="form-container">
 
-    <input type="date" id="expenseDate">
+    <div class="form-group">
+        <label for="expenseDate">Expense Date</label>
+        <input type="date" id="expenseDate">
+    </div>
 
-    <input type="number" id="amount" placeholder="Amount">
+    <div class="form-group">
 
-    <select id="category">
-        <option value="">Select Category</option>
-        <option value="Food">Food</option>
-        <option value="Grocery">Grocery</option>
-        <option value="Transport">Transport</option>
-        <option value="Household">Household</option>
-        <option value="Shopping">Shopping</option>
-        <option value="OTT">OTT</option>
-        <option value="MonthlyBills">MonthlyBills</option>
-        
-    </select>
+        <label for="amount">
+            Amount
+        </label>
 
-    <select id="subCategory">
-        <option value="">Select Sub Category</option>
-    </select>
+        <input
+            type="number"
+            id="amount"
+            placeholder="Enter Amount"
+        >
 
-    <select id="paymentMode">
-        <option value="">Payment Mode</option>
-        <option value="UPI">UPI</option>
-        <option value="Cash">Cash</option>
-        <option value="Credit Card">Axix Card</option>
-        <option value="Credit Card">ICICI Card</option>
-        <option value="Credit Card">SBI Card</option>
-        <option value="Debit Card">Axis</option>
-        <option value="Debit Card">BOB</option>
-    </select>
+    </div>
 
-    <input type="text" id="notes" placeholder="Notes">
+    <div class="form-group">
 
-    <button id="addBtn">Save Record</button>
+        <label for="category">
+            Category
+        </label>
 
-    <button id="exportBtn">Export Excel</button>
+        <select id="category">
+            <option value="">Select Category</option>
+            <option value="Food">Food</option>
+            <option value="Grocery">Grocery</option>
+            <option value="Transport">Transport</option>
+            <option value="Household">Household</option>
+            <option value="Shopping">Shopping</option>
+            <option value="OTT">OTT</option>
+            <option value="MonthlyBills">MonthlyBills</option>
+        </select>
 
-    <button id="backupBtn">Backup Data</button>
+    </div>
 
-    <button id="restoreBtn">Restore Data</button>
+    <div class="form-group">
+
+        <label for="subCategory">
+            Sub Category
+        </label>
+
+        <select id="subCategory">
+            <option value="">
+                Select Sub Category
+            </option>
+        </select>
+
+    </div>
+
+    <div class="form-group">
+
+        <label for="paymentMode">
+            Payment Mode
+        </label>
+        <select id="paymentMode">
+            <option value="">Payment Mode</option>
+            <option value="UPI">UPI</option>
+            <option value="Cash">Cash</option>
+            <option value="Credit Card">Axix Card</option>
+            <option value="Credit Card">ICICI Card</option>
+            <option value="Credit Card">SBI Card</option>
+            <option value="Debit Card">Axis</option>
+            <option value="Debit Card">BOB</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+
+        <label for="notes">
+            Notes
+        </label>
+
+        <input
+            type="text"
+            id="notes"
+            placeholder="Enter Notes"
+        >
+
+    </div>
+
+    <button id="addBtn">Save Expense</button>
+
+    <button id="exportBtn" class="secondary-btn">
+        Export Excel
+    </button>
+
+    <button id="backupBtn" class="secondary-btn">
+        Backup Data
+    </button>
+
+    <button id="restoreBtn" class="secondary-btn">
+        Restore Data
+    </button>
 
     <input type="file" id="restoreFile" accept=".json" style="display:none">
 
