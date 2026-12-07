@@ -102,9 +102,7 @@ table{
     gap:10px;
 }
 
-.form-container input{
-    flex:1 1 180px;
-}
+
 
 @media(max-width:768px){
 
@@ -149,4 +147,14 @@ th{
 
 .summary-row:last-child{
     border-bottom:none;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    flex:1 1 180px;
+}
+
+.secondary-btn{
+    background:#6c757d;
 }
