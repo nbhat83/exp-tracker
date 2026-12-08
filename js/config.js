@@ -21,19 +21,22 @@ const categoryMap = {
         "Car Petrol",
         "Activa Petrol",
         "Taxi"
+        "CarWash"
     ],
 
     Household: [
         "Maid",
         "Cook",
-        "AdHoc"
+        "AdHoc",
+        "Maid104"
     ],
 
     Shopping: [
         "Amazon",
         "Flipkart",
         "Myntra",
-        "Local Shopping"
+        "Local Shopping",
+        "OnlineShopping"
     ],
 
     OTT: [
@@ -45,6 +48,7 @@ const categoryMap = {
 
     MonthlyBills: [
         "Maintenance",
+        "Maintenance104",
         "Airtel",
         "Cook",
         "Electricity1904",
