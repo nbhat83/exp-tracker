@@ -20,7 +20,7 @@ const categoryMap = {
     Transport: [
         "Car Petrol",
         "Activa Petrol",
-        "Taxi"
+        "Taxi",
         "CarWash"
     ],
 
